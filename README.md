@@ -73,8 +73,8 @@ I believe professional growth is not a destination but a continuous process of l
 
 I welcome conversations around data architecture, engineering, artificial intelligence, technical leadership and collaborative learning.
 
-- [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
-- [Technical Articles](YOUR_BLOG_URL)
+- [LinkedIn](https://www.linkedin.com/in/praveen-kumar-goyal/)
+- [Technical Articles](https://medium.com/@praveenk0604)
 
 ---
 
